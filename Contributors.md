@@ -1,5 +1,10 @@
 **IMPORTANT:** Feel free to contribute to this page, if you see anything missing, feel free to add it.
 
+## Contents:
+- [General Rules for Contributors](#General-Rules-for-Contributors)
+- [File Organization](#File-Organization)
+- [Reading Comments](#Reading-Comments)
+
 ## General Rules for Contributors
 1. Feel free to ask for help or if you are confused
 2. Give feedback!
@@ -8,11 +13,11 @@
 The main script is called bash_cafe.sh, which will be refereed to as the master script. This includes the main loop which loops once per day in game. This script should also include all global variables with comments explaining when, where and how they are used.
 
 You will see that bash_cafe.sh refers to a number of other function libraries. These libraries (with exceptions) are in **_/scripts/functions_** . Currently, the scripts are as follows:
- - menu_functions.sh
- - save_load_functions.sh (in **_/saves_**)
- - upgrade_functions.sh
- - weather_functions.sh
- - calculation_functions.sh
+ - [menu_functions.sh](#Menu-Functions)
+ - [save_load_functions.sh](#Save/Load-Functions) (in **_/saves_**)
+ - [upgrade_functions.sh](#Upgrade-Functions)
+ - [weather_functions.sh](#Weather-Functions)
+ - [calculation_functions.sh](#Calculation-Functions)
 
 ### Menu Functions
 Despite its name, this library has more then just menu functions. It also includes any functions that handles some
