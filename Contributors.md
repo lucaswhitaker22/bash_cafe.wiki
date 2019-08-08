@@ -1,4 +1,6 @@
-IMPORTANT: Feel free to contribute to this page, if you see anything missing, feel free to add
+**IMPORTANT:** Feel free to contribute to this page, if you see anything missing, feel free to add.
+
+##General Rules for Contributors
 
 ## File Organization
 The main script is called bash_cafe.sh, which will be refereed to as the master script. This includes the main loop which loops once per day in game. This script should also include all global variables with comments explaining when, where and how they are used.
@@ -11,6 +13,8 @@ You will see that bash_cafe.sh refers to a number of other function libraries. T
  - calculation_functions.sh
 
 ### Menu Functions
+Despite its name, this library has more then just menu functions. It also includes any functions that handles some
+user-interface stuff (ex. center() centers the cursor and text in the middle of the terminal) while other user-interface stuff is handled in the master script. It also includes some functions that perform the task of a menu (ex. 
 
 ### Save/Load Functions
 
