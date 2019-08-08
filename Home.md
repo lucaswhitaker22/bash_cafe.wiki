@@ -1,3 +1,3 @@
 Welcome to the bash_cafe wiki!
-## Contents
- - Contributors
+## Pages
+ - [Contributors](https://github.com/lucaswhitaker22/bash_cafe/wiki/Contributors)
